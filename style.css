@@ -1,0 +1,239 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+
+.header{
+    display: flex;
+    align-items: center;
+}
+.header .logo{
+    padding: 30px 105px;
+}
+.header .list ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    padding: 30px 425.5px;
+
+}
+.header .list ul a{
+    text-decoration: none;
+    color: black;
+}
+.button .btn1{
+     width: 77px;
+     height: 40px;
+     color: #4caf4f;
+     background-color: #f5f7fa;
+     border: 1px solid #f5f7fa;
+     transition: all 0.5 ease-in-out;
+}
+
+.button .btn2{
+    width: 91px;
+    height: 40px;
+    background-color: #4caf4f;
+    color:#f5f7fa ;
+    border:1px solid #4caf4f;
+    border-radius: 6px;
+    transition: all 0.5 ease-in-out;
+
+}
+.button .btn1:hover{
+    color: #f5f7fa;
+    background-color: #4caf4f;
+    cursor: pointer;
+}
+.button .btn2:hover{
+    background-color: #f5f7fa;
+    color: #4caf4f;
+    cursor: pointer;
+}
+.banner{
+    display: flex;
+    gap: 104px;
+    background-color: #f5f7fa;
+    
+}
+.banner .leftcontent{
+padding: 161px 144px;
+
+
+}
+.banner .leftcontent h6{
+    font-size: 64px;
+    color: #4d4d4d;
+}
+.banner .leftcontent .heading2{
+    color: #4caf4f;
+}
+.banner .leftcontent p{
+    font-size: 16px;
+    color: #717171;
+    padding-top: 16px;
+}
+.banner .leftcontent .btn{
+    color: #f5f7fa;
+    background-color: #4caf4f;
+    width: 128px;
+    height: 52px;
+    border:1px solid #4caf4f;
+    border-radius: 4px;
+    margin-top: 32px;
+}
+.banner img{
+    padding: 96px 144px;
+}
+.clients{
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+.clients .content{
+    text-align: center;
+}
+.clients h5{ 
+    font-size: 36px;
+    color: #4d4d4d;
+}
+.clients p{
+    font-size: 16px;
+    padding-top: 8px;
+    color: #717171;
+}
+.clients .images ul{
+    display: flex;
+    align-items: center;
+    gap: 136px;
+    background-color:#4caf4f;
+    list-style: none;
+    justify-content: center;
+    margin-top: 16px;
+
+}
+
+.community h5{
+    font-size: 36px;
+    color:#4d4d4d;
+    padding: 0px 449px;
+    text-align: center;
+}
+.community p{
+    padding: 8px 449px;
+    text-align: center;
+    font-size: 16px;
+}
+.members{
+    display: flex;
+    justify-content: space-around;
+    padding-top: 16px;
+}
+.members .leftcontent img{
+    padding: 16px 101px;
+}
+.members .leftcontent{
+    width: 299px;
+    height: 260px;
+    padding-top: 16px;
+    background-color: #f5f7fa;
+    border:1px solid #abbed1;
+    border-radius: 8px;
+}
+.members .leftcontent h5{
+    font-size: 28px;
+    color: #4d4d4d;
+    padding: 8px 65px;
+
+    
+}
+.members .leftcontent p{
+    font-size: 16px;
+    padding: 24px 24px;
+}
+.pixelgrade{
+    display: flex;
+    margin-top: 42px;
+    gap: 320px;
+    background-color: #f5f7fa;
+}
+.pixelgrade img{
+    padding-left: 144px;
+}
+.pixelgrade .img2{
+    display: flex;
+    padding-top: 32px;
+    
+}
+.pixelgrade .rightcontent{
+    padding: 82.5px 0px;
+}
+.pixelgrade .rightcontent .btn{
+    width: 151px;
+    height: 52px;
+    background-color: #4caf4f;
+    color: #f5f7fa;
+    border:1px solid #4caf4f;
+    border-radius: 4px;
+    margin-top: 32px; 
+}
+.pixelgrade .rightcontent h5{
+     font-size: 36px;
+}
+.pixelgrade .rightcontent .heading2{
+    color: #4caf4f;
+}
+.pixelgrade .rightcontent p{
+  font-size: 14px;
+  padding-top: 16px;
+}
+.buisness{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 48px;
+}
+.buisness .leftcontent{
+    padding: 144px 84px;
+}
+.buisness .leftcontent h4{
+    color: #4caf4f;
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 16px;
+
+}
+.buisness .leftcontent h5{
+    font-size: 36px;
+}
+.buisness .leftcontent p{
+    font-size: 16px;
+    padding-top: 8px;
+}
+.caring{
+    padding:  48px 165px;
+    text-align: center;
+}
+.caring p{
+    padding:  8px;
+    font-size: 16px; 
+}
+.caring img{
+    padding: 16px 150px;
+
+}
+.demo{
+    padding-top: 94.6px;
+    padding-bottom: 94.6px;
+    text-align: center;
+}
+.demo h1{
+    font-size: 64px;
+}
+.demo button{
+    width: 178px;
+    height: 52px;
+    background-color: #4caf4f;
+    color: #f5f7fa;
+}
+
